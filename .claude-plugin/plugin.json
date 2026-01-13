@@ -1,0 +1,22 @@
+{
+  "name": "brand-design-system",
+  "version": "1.0.0",
+  "description": "Create comprehensive brand guides with design tokens, responsive patterns, and accessibility compliance. Generates CSS variables, Tailwind configs, and JSON tokens for any framework.",
+  "author": {
+    "name": "Joseph Tepe"
+  },
+  "keywords": [
+    "design-system",
+    "brand-guide",
+    "design-tokens",
+    "responsive",
+    "accessibility",
+    "tailwind",
+    "css-variables",
+    "wcag",
+    "mobile-first",
+    "dark-mode"
+  ],
+  "license": "MIT",
+  "repository": "https://github.com/josephtepe/brand-design-system"
+}
